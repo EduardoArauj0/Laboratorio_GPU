@@ -1,0 +1,4 @@
+numpy
+taichi
+cupy-cuda12x
+pyopencl

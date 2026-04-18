@@ -1,0 +1,35 @@
+Siga este roteiro em cada nova máquina que for testar:
+
+## Passo 1: Preparar a Pasta
+
+Copie a pasta Laboratorio_GPU_HPC para o PC de teste.
+
+Abra o terminal (PowerShell ou CMD) dentro dessa pasta.
+
+## Passo 2: Criar o Ambiente (Isolamento)
+
+```bash
+# Cria o ambiente virtual
+python -m venv .venv
+```
+```bash
+# Ativa o ambiente
+# No Windows:
+.venv\Scripts\activate
+```
+## Passo 3: Instalar Dependências
+```Bash
+# Instala tudo o que está no arquivo de requisitos
+pip install -r requisitos.txt
+```
+## Passo 4: Rodar o Experimento
+```Bash
+python src/main_benchmark.py #Para AMD ou Integrada
+python src/test_gpu_nvidea.py #Para NVIDEA
+```
+
+## Passo 5: Coletar o Resultado
+
+Vá até a pasta logs/.
+
+O arquivo CSV terá o nome da máquina (ex: resultado_PC-DO-EDU.csv).
